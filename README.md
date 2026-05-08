@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Adriano Lira (Jojo) 👋
 
-<!--
-**adriannolira/Adriannolira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de Dados focado em gerar valor através de Business Intelligence e integridade relacional.
 
-Here are some ideas to get you started:
+## 🚀 Portfólio Interativo
+Você pode visualizar meus dashboards em funcionamento aqui: 
+[**Acesse meu Portfólio no Lovable**](https://adriano-lira-showcase.lovable.app/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Habilidades Técnicas
+- **Dados:** SQL (PostgreSQL), Power BI, Excel Avançado.
+- **Modelagem:** Star Schema, Integridade Relacional, DAX.
+- **Formação:** Análise e Desenvolvimento de Sistemas (ADS).
+
+## 📊 Projetos em Destaque
+- **Inteligência de Vendas:** Modelagem completa e dashboard dinâmico.
+- **Eficiência Logística:** (Em andamento)
